@@ -90,4 +90,15 @@ Every project is an opportunity to learn something new!
 
 ---
 
+
+### 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Krishnesha&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Krishnesha&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Krishnesha&theme=tokyonight)
+
+---
+
 ⭐ Thanks for visiting my profile!
