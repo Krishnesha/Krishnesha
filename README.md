@@ -1,3 +1,4 @@
+![Krishnesha - Aspiring Web Developer](images/github-banner.png)
 # Hi, I'm Krishnesha! 👋
 
 ### 🎓 Student | Aspiring Web Developer
